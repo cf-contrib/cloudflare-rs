@@ -143,6 +143,7 @@ full = [
   "monetization",
   "network",
   "network-interconnects",
+  "network-quality",
   "observability",
   "ohttp-gateway",
   "organizations",
@@ -201,7 +202,7 @@ full = [
   "zones",
 ]
 abuse-reports = ["types"] # 10 operations
-accounts = ["types"] # 61 operations
+accounts = ["types"] # 65 operations
 acm = ["types"] # 6 operations
 addressing = ["types"] # 44 operations
 agent-memory = ["types"] # 14 operations
@@ -244,7 +245,7 @@ custom-csrs = ["types"] # 4 operations
 custom-hostnames = ["types"] # 11 operations
 custom-nameservers = ["types"] # 3 operations
 custom-pages = ["types"] # 9 operations
-d1 = ["types"] # 15 operations
+d1 = ["types"] # 18 operations
 diagnostics = ["types"] # 6 operations
 dls = ["types"] # 7 operations
 dns = ["types"] # 61 operations
@@ -257,13 +258,13 @@ email-sending = ["types"] # 21 operations
 feedback = ["types"] # 2 operations
 field-extractors = ["types"] # 3 operations
 firewall = ["types"] # 18 operations
-flagship = ["types"] # 15 operations
+flagship = ["types"] # 17 operations
 fraud = ["types"] # 2 operations
 google-tag-gateway = ["types"] # 2 operations
 healthchecks = ["types"] # 9 operations
 hyperdrive = ["types"] # 8 operations
 iam = ["types"] # 31 operations
-images = ["types"] # 34 operations
+images = ["types"] # 36 operations
 intel = ["types"] # 34 operations
 internal = ["types"] # 1 operation
 ips = ["types"] # 1 operation
@@ -283,10 +284,11 @@ mesh = ["types"] # 11 operations
 monetization = ["types"] # 8 operations
 network = ["types"] # 25 operations
 network-interconnects = ["types"] # 16 operations
-observability = ["types"] # 44 operations
+network-quality = ["types"] # 3 operations
+observability = ["types"] # 45 operations
 ohttp-gateway = ["types"] # 3 operations
 organizations = ["types"] # 18 operations
-other = ["types"] # 262 operations
+other = ["types"] # 266 operations
 page-rules = ["types"] # 6 operations
 pages = ["types"] # 27 operations
 pay-per-crawl = ["types"] # 17 operations
@@ -327,18 +329,18 @@ tunnels = ["types"] # 18 operations
 turnstile = ["types"] # 6 operations
 url-normalization = ["types"] # 3 operations
 url-scanner = ["types"] # 8 operations
-user = ["types"] # 50 operations
+user = ["types"] # 51 operations
 vectorize = ["types"] # 14 operations
-waiting-rooms = ["types"] # 24 operations
+waiting-rooms = ["types"] # 23 operations
 web-assets = ["types"] # 28 operations
 web3 = ["types"] # 12 operations
-workers = ["types"] # 77 operations
+workers = ["types"] # 78 operations
 workers-for-platforms = ["types"] # 27 operations
 workers-vpc = ["types"] # 5 operations
 workflows = ["types"] # 31 operations
 zaraz = ["types"] # 10 operations
-zero-trust = ["types"] # 524 operations
-zones = ["types"] # 63 operations
+zero-trust = ["types"] # 529 operations
+zones = ["types"] # 62 operations
 # END products
 
 [lints.cargo]
