@@ -74,6 +74,7 @@ full = [
   "analytics",
   "analytics-engine",
   "api-security",
+  "api-versioning",
   "argo",
   "artifacts",
   "audit-logs",
@@ -83,6 +84,7 @@ full = [
   "bot-management",
   "botnet-feed",
   "brand-protection",
+  "browser",
   "browser-extension",
   "browser-run",
   "builds",
@@ -183,7 +185,6 @@ full = [
   "tags",
   "tenant-custom-nameservers",
   "tenants",
-  "tunnel",
   "tunnels",
   "turnstile",
   "url-normalization",
@@ -191,6 +192,7 @@ full = [
   "user",
   "vectorize",
   "waiting-rooms",
+  "wallets",
   "web-assets",
   "web3",
   "workers",
@@ -202,21 +204,22 @@ full = [
   "zones",
 ]
 abuse-reports = ["types"] # 10 operations
-accounts = ["types"] # 65 operations
+accounts = ["types"] # 66 operations
 acm = ["types"] # 6 operations
 addressing = ["types"] # 44 operations
 agent-memory = ["types"] # 14 operations
 ai = ["types"] # 15 operations
 ai-audit = ["types"] # 2 operations
-ai-gateway = ["types"] # 74 operations
+ai-gateway = ["types"] # 82 operations
 ai-search = ["types"] # 36 operations
 ai-security = ["types"] # 4 operations
 alerting = ["types"] # 25 operations
 analytics = ["types"] # 12 operations
 analytics-engine = ["types"] # 2 operations
 api-security = ["types"] # 54 operations
+api-versioning = ["types"] # 1 operation
 argo = ["types"] # 6 operations
-artifacts = ["types"] # 19 operations
+artifacts = ["types"] # 20 operations
 audit-logs = ["types"] # 1 operation
 autorag = ["types"] # 7 operations
 basin-catalog = ["types"] # 16 operations
@@ -224,8 +227,9 @@ billing = ["types"] # 20 operations
 bot-management = ["types"] # 4 operations
 botnet-feed = ["types"] # 4 operations
 brand-protection = ["types"] # 51 operations
+browser = ["types"] # 5 operations
 browser-extension = ["types"] # 8 operations
-browser-run = ["types"] # 29 operations
+browser-run = ["types"] # 30 operations
 builds = ["types"] # 41 operations
 cache = ["types"] # 24 operations
 client-side-security = ["types"] # 13 operations
@@ -288,7 +292,7 @@ network-quality = ["types"] # 3 operations
 observability = ["types"] # 45 operations
 ohttp-gateway = ["types"] # 3 operations
 organizations = ["types"] # 18 operations
-other = ["types"] # 266 operations
+other = ["types"] # 270 operations
 page-rules = ["types"] # 6 operations
 pages = ["types"] # 27 operations
 pay-per-crawl = ["types"] # 17 operations
@@ -298,7 +302,7 @@ precursor = ["types"] # 2 operations
 previews = ["types"] # 1 operation
 queues = ["types"] # 26 operations
 r2 = ["types"] # 52 operations
-radar = ["types"] # 152 operations
+radar = ["types"] # 162 operations
 ready = ["types"] # 1 operation
 realtime = ["types"] # 81 operations
 registrar = ["types"] # 13 operations
@@ -324,14 +328,14 @@ stream = ["types"] # 48 operations
 tags = ["types"] # 7 operations
 tenant-custom-nameservers = ["types"] # 3 operations
 tenants = ["types"] # 1 operation
-tunnel = ["types"] # 1 operation
-tunnels = ["types"] # 13 operations
+tunnels = ["types"] # 14 operations
 turnstile = ["types"] # 6 operations
 url-normalization = ["types"] # 3 operations
 url-scanner = ["types"] # 8 operations
 user = ["types"] # 51 operations
 vectorize = ["types"] # 14 operations
 waiting-rooms = ["types"] # 23 operations
+wallets = ["types"] # 1 operation
 web-assets = ["types"] # 28 operations
 web3 = ["types"] # 12 operations
 workers = ["types"] # 78 operations
@@ -339,7 +343,7 @@ workers-for-platforms = ["types"] # 27 operations
 workers-vpc = ["types"] # 5 operations
 workflows = ["types"] # 31 operations
 zaraz = ["types"] # 10 operations
-zero-trust = ["types"] # 534 operations
+zero-trust = ["types"] # 540 operations
 zones = ["types"] # 62 operations
 # END products
 
