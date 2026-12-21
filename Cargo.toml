@@ -148,6 +148,7 @@ full = [
   "network-quality",
   "observability",
   "ohttp-gateway",
+  "organization-policies",
   "organizations",
   "other",
   "page-rules",
@@ -204,22 +205,22 @@ full = [
   "zones",
 ]
 abuse-reports = ["types"] # 10 operations
-accounts = ["types"] # 66 operations
+accounts = ["types"] # 65 operations
 acm = ["types"] # 6 operations
 addressing = ["types"] # 44 operations
 agent-memory = ["types"] # 14 operations
 ai = ["types"] # 15 operations
 ai-audit = ["types"] # 2 operations
-ai-gateway = ["types"] # 82 operations
+ai-gateway = ["types"] # 92 operations
 ai-search = ["types"] # 36 operations
 ai-security = ["types"] # 4 operations
 alerting = ["types"] # 25 operations
 analytics = ["types"] # 12 operations
 analytics-engine = ["types"] # 2 operations
-api-security = ["types"] # 54 operations
+api-security = ["types"] # 57 operations
 api-versioning = ["types"] # 1 operation
 argo = ["types"] # 6 operations
-artifacts = ["types"] # 20 operations
+artifacts = ["types"] # 22 operations
 audit-logs = ["types"] # 1 operation
 autorag = ["types"] # 7 operations
 basin-catalog = ["types"] # 16 operations
@@ -229,12 +230,12 @@ botnet-feed = ["types"] # 4 operations
 brand-protection = ["types"] # 51 operations
 browser = ["types"] # 5 operations
 browser-extension = ["types"] # 8 operations
-browser-run = ["types"] # 30 operations
+browser-run = ["types"] # 34 operations
 builds = ["types"] # 41 operations
 cache = ["types"] # 24 operations
 client-side-security = ["types"] # 13 operations
 cloud-connector = ["types"] # 2 operations
-cloudforce-one = ["types"] # 273 operations
+cloudforce-one = ["types"] # 277 operations
 connector-interrupts = ["types"] # 2 operations
 connector-telemetry-events = ["types"] # 2 operations
 connector-telemetry-events-latest = ["types"] # 1 operation
@@ -252,7 +253,7 @@ custom-pages = ["types"] # 9 operations
 d1 = ["types"] # 18 operations
 diagnostics = ["types"] # 6 operations
 dls = ["types"] # 7 operations
-dns = ["types"] # 61 operations
+dns = ["types"] # 59 operations
 dns-firewall = ["types"] # 7 operations
 durable-objects = ["types"] # 4 operations
 email-auth = ["types"] # 3 operations
@@ -286,17 +287,18 @@ managed-transforms = ["types"] # 3 operations
 mcp = ["types"] # 15 operations
 mesh = ["types"] # 16 operations
 monetization = ["types"] # 8 operations
-network = ["types"] # 25 operations
+network = ["types"] # 26 operations
 network-interconnects = ["types"] # 16 operations
 network-quality = ["types"] # 3 operations
-observability = ["types"] # 45 operations
+observability = ["types"] # 52 operations
 ohttp-gateway = ["types"] # 3 operations
-organizations = ["types"] # 18 operations
-other = ["types"] # 270 operations
+organization-policies = ["types"] # 13 operations
+organizations = ["types"] # 19 operations
+other = ["types"] # 268 operations
 page-rules = ["types"] # 6 operations
 pages = ["types"] # 27 operations
 pay-per-crawl = ["types"] # 17 operations
-pay-per-use = ["types"] # 27 operations
+pay-per-use = ["types"] # 16 operations
 pipelines = ["types"] # 16 operations
 precursor = ["types"] # 2 operations
 previews = ["types"] # 1 operation
@@ -304,9 +306,9 @@ queues = ["types"] # 26 operations
 r2 = ["types"] # 52 operations
 radar = ["types"] # 162 operations
 ready = ["types"] # 1 operation
-realtime = ["types"] # 81 operations
-registrar = ["types"] # 13 operations
-registrar-sandbox = ["types"] # 10 operations
+realtime = ["types"] # 82 operations
+registrar = ["types"] # 17 operations
+registrar-sandbox = ["types"] # 14 operations
 reporting = ["types"] # 6 operations
 request-tracers = ["types"] # 1 operation
 resource-sharing = ["types"] # 20 operations
@@ -324,8 +326,8 @@ spectrum = ["types"] # 10 operations
 speed = ["types"] # 10 operations
 sql = ["types"] # 2 operations
 ssl = ["types"] # 58 operations
-stream = ["types"] # 48 operations
-tags = ["types"] # 7 operations
+stream = ["types"] # 92 operations
+tags = ["types"] # 8 operations
 tenant-custom-nameservers = ["types"] # 3 operations
 tenants = ["types"] # 1 operation
 tunnels = ["types"] # 14 operations
@@ -343,7 +345,7 @@ workers-for-platforms = ["types"] # 27 operations
 workers-vpc = ["types"] # 5 operations
 workflows = ["types"] # 31 operations
 zaraz = ["types"] # 10 operations
-zero-trust = ["types"] # 540 operations
+zero-trust = ["types"] # 550 operations
 zones = ["types"] # 62 operations
 # END products
 
