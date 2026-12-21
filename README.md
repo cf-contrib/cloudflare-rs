@@ -110,7 +110,7 @@ CLOUDFLARE_API_TOKEN=... cargo run --features client,zones --example list_zones
 [`openapi/cloudflare/v4/openapi.yaml`](openapi/cloudflare/v4/openapi.yaml) is the
 source, vendored unchanged from
 [cloudflare/api-schemas](https://github.com/cloudflare/api-schemas) at
-`72320fcc9986e7e43d456f5c4ff2e013b1d6b941`.
+`6a738a000723ebf34ad1da187c84edbf0d71cfd2`.
 [`overlay.yaml`](openapi/cloudflare/v4/overlay.yaml) beside it is an
 [OpenAPI Overlay](https://spec.openapis.org/overlay/v1.1.0.html) of the fixes the
 generator needs, which says what each one is.
